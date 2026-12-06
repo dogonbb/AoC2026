@@ -28,7 +28,6 @@ pos3 = (56,35)
 path_len_1 = len(nx.shortest_path(G, "2026", "1")) - 1
 path_len_2 = len(nx.shortest_path(G, "2026", "2")) - 1
 path_len_3 = len(nx.shortest_path(G, "2026", "3")) - 1
-print(path_len_1)
 all_pos_1 = []
 for i in range (0, path_len_1 + 1):
     second_range = path_len_1 - i
@@ -54,7 +53,6 @@ for i in range (0, path_len_3 + 1):
     all_pos_3.append((pos3[0] + i, pos3[1] + second_range))
 
 sol = list(set(all_pos_1) & set(all_pos_2) & set(all_pos_3))
-print(sol)
 
 # from the plot (see below) i saw that on one axis there is a distance of 6 and on the other a distance of 7
 # between the nodes "2026" and "2"
